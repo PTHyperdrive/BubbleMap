@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BubbleMap</string>
+    <string name="tagline">Live map for the OPPO Bubble</string>
+    <string name="nav_listener_label">BubbleMap turn-by-turn reader</string>
+    <string name="notif_channel">Bubble stream</string>
+    <string name="attribution">Map data © OpenStreetMap contributors · tiles OpenFreeMap · routing Valhalla (FOSSGIS) · MapLibre. Not affiliated with OPPO or Google.</string>
+
+    <string name="card_bubble">Bubble</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_armed">Ready</string>
+    <string name="status_live">Live on Bubble</string>
+    <string name="mode_map">Map + route</string>
+    <string name="mode_mirror">Mirror screen</string>
+    <string name="send_to_bubble">Send to Bubble</string>
+    <string name="auto_arm">Show the map automatically when the Bubble preview starts</string>
+    <string name="allow_bg_location">Allow location \"all the time\" (auto-map in background)</string>
+    <string name="stop">Stop</string>
+
+    <string name="card_route">Route</string>
+    <string name="no_destination">No destination</string>
+    <string name="route_hint">In Google Maps: open a place → Share → BubbleMap</string>
+    <string name="google_nav">Also start Google Maps navigation (voice + turn banner)</string>
+    <string name="clear_route">Clear route</string>
+
+    <string name="card_turns">Google Maps turns</string>
+    <string name="allow_turns">Allow reading Google Maps turns</string>
+
+    <string name="card_style">Map style</string>
+    <string name="card_mirror">Mirror crop</string>
+    <string name="crop_height">Centre height</string>
+    <string name="crop_zoom">Zoom</string>
+
+    <string name="card_preview">Preview &amp; diagnostics</string>
+    <string name="preview">Preview</string>
+    <string name="record">Record 15 s</string>
+
+    <string name="mode_name_map">map</string>
+    <string name="mode_name_mirror">mirror</string>
+    <string name="state_idle">Idle. Tap Send to Bubble, or just start the preview in the OPPO app.</string>
+    <string name="state_armed">Ready (%1$s). Start the live preview in the OPPO Bubble app.</string>
+    <string name="state_live">Showing the %1$s on the Bubble</string>
+    <string name="state_resumed">Showing the map on the Bubble (resumed)</string>
+    <string name="state_stopped">Ready (%1$s). The Bubble preview has stopped.</string>
+    <string name="turns_on">✓ Reading Google Maps navigation</string>
+    <string name="turns_off">Off. Allow it to show Google\'s turn banner on the Bubble.</string>
+    <string name="route_none">No route yet. Share a place from Google Maps to BubbleMap.</string>
+    <string name="route_routing">Finding a route to %1$s…</string>
+    <string name="route_summary">%1$.1f km · %2$d min → %3$s</string>
+    <string name="route_arrived">Arrived at %1$s</string>
+    <string name="route_rerouting">Off route. Finding a new route…</string>
+    <string name="route_wait_fix">Waiting for a location fix to route to %1$s</string>
+    <string name="route_failed">Couldn\'t get a route (%1$s). Will retry.</string>
+    <string name="toast_finding">Finding the place…</string>
+    <string name="toast_no_coords">Couldn\'t find coordinates in what was shared</string>
+    <string name="toast_route_to">Route to %1$s</string>
+    <string name="toast_allow_location">Allow location first</string>
+    <string name="toast_no_oppo">The (patched) OPPO Bubble app is not installed</string>
+    <string name="toast_no_gmaps">Google Maps is not available</string>
+    <string name="toast_no_capture">Screen capture was not allowed</string>
+    <string name="toast_preview_not_ready">Preview not ready</string>
+    <string name="toast_bad_geo">Unsupported geo link</string>
+    <string name="demo_turn">350 m · Turn left onto Lê Lợi</string>
+    <string name="card_oppo">OPPO Bubble app</string>
+    <string name="patch_title">Patch OPPO Bubble app</string>
+    <string name="patch_open">Patch OPPO Bubble app…</string>
+    <string name="oppo_not_installed">Not installed. Install \"OPPO Bubble\" from Google Play, then patch it here.</string>
+    <string name="oppo_original">Original version: needs patching so the Bubble can show BubbleMap.</string>
+    <string name="oppo_patched">✓ Patched for BubbleMap</string>
+    <string name="patch_explain">Like Magisk: BubbleMap patches your own copy of the OPPO app on this phone and signs it with a key that never leaves the phone. Nothing is uploaded. For your own device only.</string>
+    <string name="patch_step1">1 · Patch</string>
+    <string name="patch_from_installed">Patch the installed app</string>
+    <string name="patch_from_file">Choose APK / APKS / XAPK file…</string>
+    <string name="patch_step2">2 · Install</string>
+    <string name="patch_install_note">The Play Store copy is removed first (different signature). Pair the Bubble again in the patched app afterwards.</string>
+    <string name="patch_install">Install patched app</string>
+    <string name="patch_save">Save APK to Downloads</string>
+    <string name="patch_saved">Saved to Download/BubbleMap</string>
+    <string name="patch_allow_unknown">Allow BubbleMap to install apps, then tap Install again</string>
+</resources>

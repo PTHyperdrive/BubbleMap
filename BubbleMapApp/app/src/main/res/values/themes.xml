@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3; on Android 12+ colours follow the wallpaper (Material You, applied in BubbleMapApp) -->
+    <style name="Theme.BubbleMap" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bm_primary</item>
+        <item name="colorSecondary">@color/bm_secondary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="BubbleMap.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <style name="BubbleMap.CardTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">Bản đồ trực tiếp cho OPPO Bubble</string>
+    <string name="nav_listener_label">BubbleMap đọc hướng rẽ</string>
+    <string name="notif_channel">Truyền hình lên Bubble</string>
+    <string name="attribution">Dữ liệu bản đồ © OpenStreetMap contributors · tiles OpenFreeMap · định tuyến Valhalla (FOSSGIS) · MapLibre. Không liên quan đến OPPO hay Google.</string>
+
+    <string name="card_bubble">Bubble</string>
+    <string name="status_idle">Chưa bật</string>
+    <string name="status_armed">Sẵn sàng</string>
+    <string name="status_live">Đang hiện trên Bubble</string>
+    <string name="mode_map">Bản đồ + lộ trình</string>
+    <string name="mode_mirror">Phản chiếu</string>
+    <string name="send_to_bubble">Gửi lên Bubble</string>
+    <string name="auto_arm">Tự hiện bản đồ khi Bubble bắt đầu xem trước</string>
+    <string name="allow_bg_location">Cho phép vị trí \"luôn luôn\" (tự hiện bản đồ khi chạy nền)</string>
+    <string name="stop">Dừng</string>
+
+    <string name="card_route">Lộ trình</string>
+    <string name="no_destination">Chưa có điểm đến</string>
+    <string name="route_hint">Trong Google Maps: mở một địa điểm → Chia sẻ → BubbleMap</string>
+    <string name="google_nav">Mở luôn chỉ đường Google Maps (giọng nói + hướng rẽ)</string>
+    <string name="clear_route">Xoá lộ trình</string>
+
+    <string name="card_turns">Hướng rẽ Google Maps</string>
+    <string name="allow_turns">Cho phép đọc hướng rẽ Google Maps</string>
+
+    <string name="card_style">Kiểu bản đồ</string>
+    <string name="card_mirror">Vùng phản chiếu</string>
+    <string name="crop_height">Độ cao tâm</string>
+    <string name="crop_zoom">Thu phóng</string>
+
+    <string name="card_preview">Xem trước &amp; chẩn đoán</string>
+    <string name="preview">Xem trước</string>
+    <string name="record">Quay 15 giây</string>
+
+    <string name="mode_name_map">bản đồ</string>
+    <string name="mode_name_mirror">phản chiếu</string>
+    <string name="state_idle">Chưa bật. Bấm Gửi lên Bubble, hoặc chỉ cần bật xem trước trong app OPPO.</string>
+    <string name="state_armed">Sẵn sàng (%1$s). Hãy bật xem trước trực tiếp trong app OPPO Bubble.</string>
+    <string name="state_live">Đang hiện %1$s trên Bubble</string>
+    <string name="state_resumed">Đang hiện bản đồ trên Bubble (đã nối lại)</string>
+    <string name="state_stopped">Sẵn sàng (%1$s). Bubble đã dừng xem trước.</string>
+    <string name="turns_on">✓ Đang đọc chỉ đường Google Maps</string>
+    <string name="turns_off">Đang tắt. Hãy cho phép để hiện hướng rẽ của Google trên Bubble.</string>
+    <string name="route_none">Chưa có lộ trình. Chia sẻ một địa điểm từ Google Maps sang BubbleMap.</string>
+    <string name="route_routing">Đang tìm đường tới %1$s…</string>
+    <string name="route_summary">%1$.1f km · %2$d phút → %3$s</string>
+    <string name="route_arrived">Đã tới %1$s</string>
+    <string name="route_rerouting">Đi lệch đường. Đang tìm đường mới…</string>
+    <string name="route_wait_fix">Đang chờ định vị để tìm đường tới %1$s</string>
+    <string name="route_failed">Không lấy được lộ trình (%1$s). Sẽ thử lại.</string>
+    <string name="toast_finding">Đang tìm địa điểm…</string>
+    <string name="toast_no_coords">Không tìm thấy toạ độ trong nội dung được chia sẻ</string>
+    <string name="toast_route_to">Lộ trình tới %1$s</string>
+    <string name="toast_allow_location">Hãy cho phép vị trí trước</string>
+    <string name="toast_no_oppo">Chưa cài app OPPO Bubble (bản đã vá)</string>
+    <string name="toast_no_gmaps">Không có Google Maps</string>
+    <string name="toast_no_capture">Chưa cho phép ghi màn hình</string>
+    <string name="toast_preview_not_ready">Khung xem trước chưa sẵn sàng</string>
+    <string name="toast_bad_geo">Liên kết geo không hỗ trợ</string>
+    <string name="demo_turn">350 m · Rẽ trái vào Lê Lợi</string>
+    <string name="card_oppo">App OPPO Bubble</string>
+    <string name="patch_title">Vá app OPPO Bubble</string>
+    <string name="patch_open">Vá app OPPO Bubble…</string>
+    <string name="oppo_not_installed">Chưa cài. Hãy cài \"OPPO Bubble\" từ Google Play rồi vá tại đây.</string>
+    <string name="oppo_original">Bản gốc: cần vá để Bubble hiện được BubbleMap.</string>
+    <string name="oppo_patched">✓ Đã vá cho BubbleMap</string>
+    <string name="patch_explain">Giống Magisk: BubbleMap vá chính bản app OPPO trên máy bạn và ký bằng khoá không bao giờ rời khỏi máy. Không tải lên đâu cả. Chỉ dùng cho máy của bạn.</string>
+    <string name="patch_step1">1 · Vá</string>
+    <string name="patch_from_installed">Vá app đã cài</string>
+    <string name="patch_from_file">Chọn file APK / APKS / XAPK…</string>
+    <string name="patch_step2">2 · Cài đặt</string>
+    <string name="patch_install_note">Bản từ Play Store sẽ bị gỡ trước (khác chữ ký). Sau đó ghép đôi lại Bubble trong app đã vá.</string>
+    <string name="patch_install">Cài app đã vá</string>
+    <string name="patch_save">Lưu APK vào Download</string>
+    <string name="patch_saved">Đã lưu vào Download/BubbleMap</string>
+    <string name="patch_allow_unknown">Hãy cho phép BubbleMap cài ứng dụng, rồi bấm Cài lại</string>
+</resources>

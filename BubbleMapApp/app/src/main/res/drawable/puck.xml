@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Heading-up position arrow, always drawn at the follow point -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,2 L35,36 L20,28 L5,36 Z" />
+    <path
+        android:fillColor="#1E88FF"
+        android:pathData="M20,7 L31,32 L20,26 L9,32 Z" />
+</vector>

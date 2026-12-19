@@ -1,0 +1,36 @@
+# Allowlist: this folder also holds private working files (OPPO APKs, decompiled code, logs, device backups,
+# test clips). Only the paths re-included below are part of the repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.vi.md
+!/LICENSE
+!/BubbleMapApp/
+!/patch/
+!/docs/
+
+/patch/*
+!/patch/patch.ps1
+!/patch/apply_patches.py
+!/patch/add_dex.py
+
+/docs/*
+!/docs/images/
+!/docs/tools/
+
+# Android project
+/BubbleMapApp/local.properties
+/BubbleMapApp/keystore.properties
+/BubbleMapApp/*.jks
+/BubbleMapApp/*.keystore
+/BubbleMapApp/.gradle/
+/BubbleMapApp/.kotlin/
+/BubbleMapApp/.idea/
+/BubbleMapApp/build/
+/BubbleMapApp/app/build/
+/BubbleMapApp/captures/
+*.iml
+*.apk
+*.aab
+*.h264
