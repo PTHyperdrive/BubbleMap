@@ -126,11 +126,16 @@ Khoá dùng để ký bản vá được tạo trong Android Keystore và không
   ruộng lúa hay đi đường vòng, tụi mình xin lỗi, nhưng **không chịu trách nhiệm**.
 - **Lái xe an toàn.** Luôn tuân thủ biển báo và luật giao thông. Đừng nhìn chằm chằm vào Bubble khi đang chạy: chỉ
   liếc qua, hoặc tấp vào lề rồi hãy xem.
-- Phần mềm được cung cấp **nguyên trạng**, không có bất kỳ bảo hành nào (xem [LICENSE](LICENSE)).
+- Phần mềm được cung cấp **nguyên trạng**, không có bất kỳ bảo hành nào (xem [LICENSE](LICENSE)). **Cấm dùng vào mục
+  đích thương mại**: xem phần giấy phép bên dưới.
 
 ## Ghi công & giấy phép
 
-Code của BubbleMap dùng giấy phép MIT. App dùng [MapLibre Native](https://github.com/maplibre/maplibre-native)
+**Giấy phép: [PolyForm Noncommercial 1.0.0](LICENSE).** Bạn được dùng, sửa và chia sẻ BubbleMap cho mọi mục đích
+**phi thương mại** (dùng cá nhân, sở thích, học tập, tổ chức phi lợi nhuận). **Cấm bán, hoặc đưa vào sản phẩm hay
+dịch vụ kinh doanh.** Khi chia sẻ lại (kể cả bản đã sửa), phải giữ nguyên dòng `Required Notice`.
+
+App dùng [MapLibre Native](https://github.com/maplibre/maplibre-native)
 (BSD-2-Clause), dữ liệu bản đồ © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL) qua
 [OpenFreeMap](https://openfreemap.org), định tuyến bằng [Valhalla](https://github.com/valhalla/valhalla) trên máy
 chủ [FOSSGIS](https://fossgis.de), [ARSCLib](https://github.com/REAndroid/ARSCLib) (Apache-2.0),

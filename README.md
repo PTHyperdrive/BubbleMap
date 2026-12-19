@@ -124,11 +124,15 @@ The patch-signing key is created in the Android Keystore and never leaves your p
   round, we're sorry, but **we're not responsible**.
 - **Ride safely.** Always follow traffic signs and the law. Don't stare at the Bubble while riding: glance, or pull
   over to check.
-- Provided **as is**, without any warranty (see [LICENSE](LICENSE)).
+- Provided **as is**, without any warranty (see [LICENSE](LICENSE)). **No commercial use**: see the license below.
 
 ## Credits & licenses
 
-BubbleMap's own code is MIT-licensed. It uses [MapLibre Native](https://github.com/maplibre/maplibre-native)
+**License: [PolyForm Noncommercial 1.0.0](LICENSE).** You may use, change and share BubbleMap for any
+**noncommercial** purpose (personal use, hobby, study, nonprofits). **Selling it, or using it in a commercial
+product or service, is not allowed.** If you share it or a modified version, keep the `Required Notice` line.
+
+BubbleMap uses [MapLibre Native](https://github.com/maplibre/maplibre-native)
 (BSD-2-Clause), map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL) via
 [OpenFreeMap](https://openfreemap.org), routing by [Valhalla](https://github.com/valhalla/valhalla) on the
 [FOSSGIS](https://fossgis.de) server, [ARSCLib](https://github.com/REAndroid/ARSCLib) (Apache-2.0),
