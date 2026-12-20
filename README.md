@@ -7,9 +7,11 @@
 BubbleMap draws a heading-up map with your route on the Bubble, shows Google Maps' turn banner on it, and keeps
 going with the phone locked in your pocket or on the handlebar mount.
 
+<!-- screenshots coming soon
 | Main screen | Main screen (scrolled) | Patcher |
 |---|---|---|
 | ![Main screen](docs/images/en_main1.png) | ![Route, turns, style](docs/images/en_main2.png) | ![Patcher](docs/images/en_patch.png) |
+-->
 
 ## What it does
 
@@ -63,7 +65,7 @@ locked, and keeps the picture centred when a camera is open.
 
 ## The screens
 
-**Main screen** (numbers as in the pictures):
+**Main screen** (top to bottom):
 
 | # | What it is |
 |---|---|

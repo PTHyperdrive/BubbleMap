@@ -8,9 +8,11 @@ không cần root.**
 BubbleMap vẽ bản đồ xoay theo hướng đi, kèm lộ trình, lên Bubble. Hướng rẽ của Google Maps cũng hiện trên đó.
 Điện thoại khoá màn hình, để trong túi hay gắn trên giá xe, bản đồ vẫn chạy.
 
+<!-- ảnh chụp màn hình sẽ bổ sung sau
 | Màn hình chính | Màn hình chính (cuộn xuống) | Trình vá |
 |---|---|---|
 | ![Màn hình chính](docs/images/vi_main1.png) | ![Lộ trình, hướng rẽ, kiểu bản đồ](docs/images/vi_main2.png) | ![Trình vá](docs/images/vi_patch.png) |
+-->
 
 ## App làm được gì
 
@@ -65,7 +67,7 @@ giữa khi có camera đang mở.
 
 ## Giải thích màn hình
 
-**Màn hình chính** (số trùng với số trong ảnh):
+**Màn hình chính** (từ trên xuống):
 
 | # | Là gì |
 |---|---|
